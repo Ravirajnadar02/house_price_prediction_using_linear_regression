@@ -1,0 +1,1 @@
+this project is about house price prediction using simple linear regression with converting categorical columns values to numerical which is a import step when we are dealingg with numerical values columns
